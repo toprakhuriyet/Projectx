@@ -39,7 +39,19 @@
     "expo-file-system": "~16.0.6",
     "@expo/vector-icons": "^14.0.0",
     "react-native-reanimated": "~3.6.1",
-    "react-native-gesture-handler": "~2.14.0"
+    "react-native-gesture-handler": "~2.14.0",
+    "react-native-adapty": "^2.10.3",
+    "react-native-purchases": "^7.25.1",
+    "@react-native-firebase/app": "^19.0.1",
+    "@react-native-firebase/analytics": "^19.0.1",
+    "@react-native-firebase/crashlytics": "^19.0.1",
+    "react-native-fbsdk-next": "^12.1.4",
+    "@invertase/react-native-apple-authentication": "^2.3.0",
+    "react-native-tiktok-sdk": "^1.0.0",
+    "react-native-adjust": "^4.38.1",
+    "axios": "^1.6.0",
+    "async-storage": "^0.1.0",
+    "@react-native-async-storage/async-storage": "^1.21.0"
   },
   "devDependencies": {
     "@babel/core": "^7.23.0",
